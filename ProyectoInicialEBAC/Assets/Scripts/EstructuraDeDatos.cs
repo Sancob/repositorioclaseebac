@@ -15,7 +15,7 @@ public class EstructuraDeDatos : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        DemoLista();
+        //DemoLista();
         //DemoDictionary("escopeta");
         //DemoDictionary("cuchillo");
     }
